@@ -1,0 +1,23 @@
+<h2>Editar Diretor</h2>
+<form action="/diretores/editar/{{diretor.id}}" method="POST">
+    <div>
+        <label>Nome:</label><br>
+        <input type="text" name="nome" value="{{diretor.nome}}" required>
+    </div>
+    <br>
+    <div>
+        <label>Ano de Nascimento:</label><br>
+        <input type="number" name="anoNascimento" value="{{diretor.anoNascimento}}" required>
+    </div>
+    <br>
+    <div>
+        <label>
+            <input type="checkbox" name="emAtividade" {{#if diretor.emAtividade}}checked{{/if}}> Em Atividade
+        </label>
+    </div>
+    <br>
+    <div>
+        <button type="submit">Atualizar</button>
+        <a href="/diretores">Cancelar</a>
+    </div>
+</form>

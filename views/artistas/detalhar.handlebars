@@ -1,0 +1,16 @@
+<h2>Detalhes do Artista</h2>
+
+<p><strong>ID:</strong> {{artista.id}}</p>
+<p><strong>Nome:</strong> {{artista.nome}}</p>
+<p><strong>Nome Artístico:</strong> {{artista.nomeArtistico}}</p>
+<p><strong>Ano de Nascimento:</strong> {{artista.anoNascimento}}</p>
+<p><strong>Em Atividade:</strong> {{#if artista.emAtividade}}Sim{{else}}Não{{/if}}</p>
+<p><strong>Técnicas de Atuação:</strong> {{artista.tecnicasAtuacao}}</p>
+{{#if artista.foto}}
+<p><strong>Foto:</strong><br><img src="{{artista.foto}}" alt="Foto de {{artista.nome}}" width="200"></p>
+{{/if}}
+
+<p>
+    <a href="/artistas/editar/{{artista.id}}">Editar</a> | 
+    <a href="/artistas">Voltar para Lista</a>
+</p>

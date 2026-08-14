@@ -1,0 +1,23 @@
+<h2>Cadastrar Diretor</h2>
+<form action="/diretores/novo" method="POST">
+    <div>
+        <label>Nome:</label><br>
+        <input type="text" name="nome" required>
+    </div>
+    <br>
+    <div>
+        <label>Ano de Nascimento:</label><br>
+        <input type="number" name="anoNascimento" required>
+    </div>
+    <br>
+    <div>
+        <label>
+            <input type="checkbox" name="emAtividade" checked> Em Atividade
+        </label>
+    </div>
+    <br>
+    <div>
+        <button type="submit">Salvar</button>
+        <a href="/diretores">Cancelar</a>
+    </div>
+</form>

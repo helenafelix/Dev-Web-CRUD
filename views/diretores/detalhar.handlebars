@@ -1,0 +1,11 @@
+<h2>Detalhes do Diretor</h2>
+
+<p><strong>ID:</strong> {{diretor.id}}</p>
+<p><strong>Nome:</strong> {{diretor.nome}}</p>
+<p><strong>Ano de Nascimento:</strong> {{diretor.anoNascimento}}</p>
+<p><strong>Em Atividade:</strong> {{#if diretor.emAtividade}}Sim{{else}}Não{{/if}}</p>
+
+<p>
+    <a href="/diretores/editar/{{diretor.id}}">Editar</a> | 
+    <a href="/diretores">Voltar para Lista</a>
+</p>

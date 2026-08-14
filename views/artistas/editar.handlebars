@@ -1,0 +1,38 @@
+<h2>Editar Artista</h2>
+<form action="/artistas/editar/{{artista.id}}" method="POST">
+    <div>
+        <label>Nome:</label><br>
+        <input type="text" name="nome" value="{{artista.nome}}" required>
+    </div>
+    <br>
+    <div>
+        <label>Nome Artístico:</label><br>
+        <input type="text" name="nomeArtistico" value="{{artista.nomeArtistico}}">
+    </div>
+    <br>
+    <div>
+        <label>Ano de Nascimento:</label><br>
+        <input type="number" name="anoNascimento" value="{{artista.anoNascimento}}" required>
+    </div>
+    <br>
+    <div>
+        <label>URL da Foto:</label><br>
+        <input type="text" name="foto" value="{{artista.foto}}">
+    </div>
+    <br>
+    <div>
+        <label>Técnicas de Atuação:</label><br>
+        <textarea name="tecnicasAtuacao">{{artista.tecnicasAtuacao}}</textarea>
+    </div>
+    <br>
+    <div>
+        <label>
+            <input type="checkbox" name="emAtividade" {{#if artista.emAtividade}}checked{{/if}}> Em Atividade
+        </label>
+    </div>
+    <br>
+    <div>
+        <button type="submit">Atualizar</button>
+        <a href="/artistas">Cancelar</a>
+    </div>
+</form>

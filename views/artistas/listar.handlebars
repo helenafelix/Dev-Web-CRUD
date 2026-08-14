@@ -1,0 +1,38 @@
+<h2>Lista de Artistas</h2>
+<p><a href="/artistas/novo">Cadastrar Novo Artista</a></p>
+<hr>
+
+{{#if artistas.length}}
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Nome Artístico</th>
+            <th>Ano Nasc.</th>
+            <th>Em Atividade</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each artistas}}
+        <tr>
+            <td>{{this.id}}</td>
+            <td>{{this.nome}}</td>
+            <td>{{this.nomeArtistico}}</td>
+            <td>{{this.anoNascimento}}</td>
+            <td>{{#if this.emAtividade}}Sim{{else}}Não{{/if}}</td>
+            <td>
+                <a href="/artistas/{{this.id}}">Detalhar</a> | 
+                <a href="/artistas/editar/{{this.id}}">Editar</a> | 
+                <form action="/artistas/excluir/{{this.id}}" method="POST" style="display:inline;">
+                    <button type="submit" onclick="return confirm('Deseja excluir?')">Excluir</button>
+                </form>
+            </td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+{{else}}
+<p>Nenhum artista cadastrado.</p>
+{{/if}}
